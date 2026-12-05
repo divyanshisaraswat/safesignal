@@ -1,6 +1,6 @@
 import express from "express";
 import rateLimit from "express-rate-limit";
-import { askClaude, clean } from "../lib/ai.js";
+import { askClaude, clean } from "../lib/AI.js";
 
 const router = express.Router();
 

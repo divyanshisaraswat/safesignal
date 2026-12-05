@@ -1,7 +1,7 @@
 import express from "express";
 import crypto from "crypto";
 import Journey from "../models/Journey.js";
-import { clean } from "../lib/ai.js";
+import { clean } from "../lib/AI.js";
 
 const router = express.Router();
 
