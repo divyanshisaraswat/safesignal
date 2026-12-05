@@ -1,12 +1,12 @@
-import mapRouter from "./routes/map.js"; 
+import mapRouter from "./routes/Map.js"; 
 import "dotenv/config";
 import express from "express";
 import cors from "cors";
 import mongoose from "mongoose";
 import rateLimit from "express-rate-limit";
-import assistantRouter from "./routes/assistant.js";
+import assistantRouter from "./routes/Assistant.js";
 import simulatorRouter from "./routes/Simulator.js";
-import journeysRouter from "./routes/journeys.js";
+import journeysRouter from "./routes/Journeys.js";
 
 const app = express(); // 2. Declare 'app' first!
 app.set("trust proxy", 1);
