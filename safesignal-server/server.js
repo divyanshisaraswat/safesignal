@@ -9,7 +9,7 @@ import simulatorRouter from "./routes/Simulator.js";
 import journeysRouter from "./routes/journeys.js";
 
 const app = express(); // 2. Declare 'app' first!
-
+app.set("trust proxy", 1);
 app.use(cors({ origin: process.env.CLIENT_ORIGIN }));
 app.use(express.json({ limit: "10kb" }));
 app.use(rateLimit({ windowMs: 15 * 60 * 1000, max: 300 }));
