@@ -10,10 +10,10 @@ import {
   ShieldCheck,
   Zap,
 } from "lucide-react";
-import Planner from "./Planner";
-import Journey from "./Journey";
-import Privacy from "./Privacy";
-import Simulator from "./Simulator";
+import Planner from "./planner";
+import Journey from "./journey";
+import Privacy from "./privacy";
+import Simulator from "./simulator";
 
 export default function HeroSection({
   journey,
